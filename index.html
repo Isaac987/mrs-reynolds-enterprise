@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reynolds Enterprises: Officiating Love Stories | Mrs. Reynolds Enterprises, LLC</title>
+    <meta name="description" content="Ordained Wedding Officiant in Eugene & Springfield, Oregon. Over 25 years of public speaking experience crafting personalized wedding ceremonies.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind Custom Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        rosewood: {
+                            50: '#fdf8f8',
+                            100: '#faefef',
+                            200: '#f4dede',
+                            300: '#ebc4c4',
+                            400: '#dc9f9f',
+                            500: '#c97878',
+                            600: '#b35959',
+                            700: '#964646',
+                            800: '#7c3c3c',
+                            900: '#673636',
+                        },
+                        sage: {
+                            50: '#f6f8f6',
+                            100: '#e9efe9',
+                            200: '#d4dfd4',
+                            600: '#5a785c',
+                            700: '#486049',
+                            800: '#3b4e3c',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-rosewood-50 text-stone-800 font-sans antialiased selection:bg-rosewood-200 selection:text-rosewood-900">
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-rosewood-200/70 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand / Logo -->
+                <a href="#" class="flex flex-col">
+                    <span class="font-serif text-xl sm:text-2xl font-bold text-stone-900 tracking-tight">
+                        Mrs. Reynolds Enterprises, LLC
+                    </span>
+                    <span class="text-xs uppercase tracking-widest text-rosewood-600 font-medium">
+                        Officiating Love Stories
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-sm font-medium text-stone-700 hover:text-rosewood-600 transition">Services</a>
+                    <a href="#rates" class="text-sm font-medium text-stone-700 hover:text-rosewood-600 transition">Rates & Packages</a>
+                    <a href="#meet-lisa" class="text-sm font-medium text-stone-700 hover:text-rosewood-600 transition">Meet Lisa</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-full bg-rosewood-600 text-white text-sm font-medium hover:bg-rosewood-700 transition shadow-sm">
+                        Reach Out
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl text-stone-700 hover:bg-rosewood-100 transition">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-rosewood-200 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#services" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-base font-medium text-stone-700 hover:bg-rosewood-50 hover:text-rosewood-700">Services</a>
+            <a href="#rates" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-base font-medium text-stone-700 hover:bg-rosewood-50 hover:text-rosewood-700">Rates & Packages</a>
+            <a href="#meet-lisa" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-base font-medium text-stone-700 hover:bg-rosewood-50 hover:text-rosewood-700">Meet Lisa</a>
+            <a href="#contact" class="mobile-nav-link block py-3 px-4 rounded-xl bg-rosewood-600 text-white text-center font-medium shadow-sm">
+                Reach Out to Me Here
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-rosewood-100/80 via-rosewood-50 to-white py-16 sm:py-24 lg:py-28">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-rosewood-200 text-rosewood-700 text-xs sm:text-sm font-medium mb-6 shadow-sm">
+                <i class="fa-solid fa-heart"></i>
+                <span>Ordained Wedding Officiant</span>
+            </div>
+            
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-stone-900 leading-tight mb-6">
+                Wedding Officiant Services
+            </h1>
+            
+            <p class="max-w-2xl mx-auto text-lg sm:text-xl text-stone-600 leading-relaxed mb-10">
+                Crafting heartfelt, personalized ceremonies that celebrate your unique love story—specializing in intimate weddings, elopements, and meaningful smaller gatherings.
+            </p>
+
+            <!-- Primary Hero Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#rates" class="w-full sm:w-auto px-8 py-4 rounded-full bg-rosewood-600 hover:bg-rosewood-700 text-white font-medium text-base shadow-md hover:shadow-lg transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <span>View Officiating Packages & Rates</span>
+                </a>
+                <a href="tel:4583353848" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white hover:bg-rosewood-50 text-stone-800 border border-stone-300 font-medium text-base shadow-sm transition flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-phone text-rosewood-600"></i>
+                    <span>458-335-3848</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Experience & Services Section -->
+    <section id="services" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-semibold uppercase tracking-widest text-rosewood-600">Our Experience & Services</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-2 mb-4">
+                    Personalized Wedding Officiating
+                </h2>
+                <div class="w-16 h-1 bg-rosewood-400 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left Feature Card -->
+                <div class="lg:col-span-7 bg-rosewood-50/70 border border-rosewood-200/70 rounded-3xl p-8 sm:p-10 shadow-sm">
+                    <p class="text-stone-700 text-lg leading-relaxed mb-6">
+                        Every couple has a unique story to share. Whether you opt to have a traditional ceremony or would like it to be short and sweet, the outcome is to build a life full of love and adventure!
+                    </p>
+                    <p class="text-stone-700 text-lg leading-relaxed mb-8">
+                        I have over <strong>25 years of experience</strong> in public speaking and working with people. I bring a lot of compassion and care to each ceremony.
+                    </p>
+                    
+                    <div class="bg-white rounded-2xl p-6 border border-rosewood-200/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                        <div>
+                            <h3 class="font-serif font-semibold text-lg text-stone-900">Transparent Packages & Rates</h3>
+                            <p class="text-sm text-stone-600">Explore options starting at $50 in the Eugene/Springfield area.</p>
+                        </div>
+                        <a href="#rates" class="shrink-0 px-5 py-2.5 rounded-full bg-stone-900 text-white text-sm font-medium hover:bg-rosewood-700 transition">
+                            See All Rates
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Highlights Grid -->
+                <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
+                    <div class="p-6 rounded-2xl border border-stone-200 bg-white shadow-sm hover:border-rosewood-300 transition">
+                        <div class="w-11 h-11 rounded-xl bg-rosewood-100 text-rosewood-700 flex items-center justify-center text-lg mb-4">
+                            <i class="fa-solid fa-feather-pointed"></i>
+                        </div>
+                        <h3 class="font-serif font-semibold text-xl text-stone-900 mb-2">Intimate &amp; Tailored Ceremonies</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">
+                            Specializing in smaller weddings, elopements, and close-knit gatherings—every ceremony is customized to reflect your personality as a couple.
+                        </p>
+                    </div>
+
+                    <div class="p-6 rounded-2xl border border-stone-200 bg-white shadow-sm hover:border-rosewood-300 transition">
+                        <div class="w-11 h-11 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center text-lg mb-4">
+                            <i class="fa-solid fa-microphone-lines"></i>
+                        </div>
+                        <h3 class="font-serif font-semibold text-xl text-stone-900 mb-2">25+ Years Speaking Experience</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">
+                            Warm, clear, and poised public speaking ensures your guests feel engaged and every meaningful word resonates.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Officiating Packages & Rates Section -->
+    <section id="rates" class="py-16 sm:py-24 bg-rosewood-50/70 border-t border-rosewood-200/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-xs font-semibold uppercase tracking-widest text-rosewood-600">Pricing Guide</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-2 mb-4">
+                    Officiating Packages & Rates
+                </h2>
+                <p class="text-stone-600 text-base sm:text-lg">
+                    Mrs. Reynolds Enterprises, LLC features clear, straightforward officiating packages tailored to the size and style of your celebration.
+                </p>
+                <div class="w-16 h-1 bg-rosewood-400 mx-auto rounded-full mt-5"></div>
+            </div>
+
+            <!-- 4 Package Cards Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                
+                <!-- Package 1: The Short and Sweet -->
+                <div class="bg-white rounded-3xl p-8 border border-rosewood-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-4 mb-5 border-b border-rosewood-100">
+                            <div>
+                                <span class="inline-block text-xs font-semibold uppercase tracking-wider text-rosewood-600 mb-1">Fewer than 30 Guests</span>
+                                <h3 class="font-serif text-2xl font-bold text-stone-900">The Short and Sweet</h3>
+                            </div>
+                            <span class="font-serif text-3xl font-bold text-rosewood-700">$50</span>
+                        </div>
+
+                        <p class="text-stone-700 text-sm sm:text-base leading-relaxed mb-5">
+                            This ceremony is very short and will be approximately <strong>15 minutes long</strong>. It includes a welcome, declaration of intent (I do’s), ring exchange, and the pronouncement. If you are having a wedding with fewer than 30 invited guests, this is a great option. <em>(Rehearsal option not available).</em>
+                        </p>
+
+                        <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-500 mb-3">This package includes:</h4>
+                        <ul class="space-y-2.5 text-sm text-stone-700 mb-6">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>Consultation and on-going communication (via phone call, text, video call, or in person), to discuss preferences &amp; the ceremony.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>15–20 minute no frills and “no sermon” ceremony at any location within the Eugene/Springfield vicinity <em>(additional charge for travel beyond Eugene/Springfield area)</em>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-xmark text-stone-400 mt-1 shrink-0"></i>
+                                <span class="text-stone-500">Rehearsal option is not available with the Short and Sweet package.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <span class="text-xs font-medium text-sage-700 bg-sage-50 px-3 py-1.5 rounded-lg border border-sage-200/70">
+                            <i class="fa-solid fa-file-signature mr-1"></i> Signing &amp; delivery of legal marriage certificate included
+                        </span>
+                        <a href="#contact" onclick="selectPackageInForm('The Short and Sweet ($50)')" class="text-sm font-semibold text-rosewood-600 hover:text-rosewood-800 transition shrink-0">
+                            Inquire &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Package 2: The Short and Sweet Plus -->
+                <div class="bg-white rounded-3xl p-8 border border-rosewood-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-4 mb-5 border-b border-rosewood-100">
+                            <div>
+                                <span class="inline-block text-xs font-semibold uppercase tracking-wider text-rosewood-600 mb-1">More than 30 Guests</span>
+                                <h3 class="font-serif text-2xl font-bold text-stone-900">The Short and Sweet Plus</h3>
+                            </div>
+                            <span class="font-serif text-3xl font-bold text-rosewood-700">$75</span>
+                        </div>
+
+                        <p class="text-stone-700 text-sm sm:text-base leading-relaxed mb-5">
+                            This ceremony is very short and will be approximately <strong>15–20 minutes long</strong>. It includes a welcome, declaration of intent (I do’s), ring exchange, and the pronouncement. If you are having a wedding with more than 30 guests, this is a great option. <em>(No rehearsal option).</em>
+                        </p>
+
+                        <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-500 mb-3">This package includes:</h4>
+                        <ul class="space-y-2.5 text-sm text-stone-700 mb-6">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>Consultation and on-going communication (via phone call, text, video call, or in person), to discuss preferences &amp; the ceremony.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>15–20 minute no frills and “no sermon” ceremony at any location within the Eugene/Springfield vicinity <em>(additional charge for travel beyond Eugene/Springfield area)</em>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-xmark text-stone-400 mt-1 shrink-0"></i>
+                                <span class="text-stone-500">Rehearsal option is not available with the Short and Sweet Plus package.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <span class="text-xs font-medium text-sage-700 bg-sage-50 px-3 py-1.5 rounded-lg border border-sage-200/70">
+                            <i class="fa-solid fa-file-signature mr-1"></i> Signing &amp; delivery of legal marriage certificate included
+                        </span>
+                        <a href="#contact" onclick="selectPackageInForm('The Short and Sweet Plus ($75)')" class="text-sm font-semibold text-rosewood-600 hover:text-rosewood-800 transition shrink-0">
+                            Inquire &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Package 3: Traditional Wedding Ceremony -->
+                <div class="bg-white rounded-3xl p-8 border-2 border-rosewood-400 shadow-md hover:shadow-lg transition flex flex-col justify-between relative">
+                    <div class="absolute -top-3.5 right-6 bg-rosewood-600 text-white text-xs font-semibold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
+                        Full Ceremony &amp; Rehearsal
+                    </div>
+
+                    <div>
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-4 mb-5 border-b border-rosewood-100">
+                            <div>
+                                <span class="inline-block text-xs font-semibold uppercase tracking-wider text-rosewood-600 mb-1">Religious or Non-Religious</span>
+                                <h3 class="font-serif text-2xl font-bold text-stone-900">Traditional Wedding Ceremony</h3>
+                            </div>
+                            <span class="font-serif text-3xl font-bold text-rosewood-700">$250</span>
+                        </div>
+
+                        <p class="text-stone-700 text-sm sm:text-base leading-relaxed mb-5">
+                            This ceremony is traditional and is approximately <strong>25–35 minutes long</strong>. It includes an introduction of the couple, readings focused on love and partnership, declaration of intent (I do’s), ring exchange, and the pronouncement. Rehearsal not exceeding one hour in length included. <em>If the rehearsal is outside of the Greater Eugene/Springfield vicinity, additional travel fees will apply.</em>
+                        </p>
+
+                        <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-500 mb-3">This package includes:</h4>
+                        <ul class="space-y-2.5 text-sm text-stone-700 mb-6">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>Consultation and on-going communication (via phone call, text, video call, or in person) to discuss preferences &amp; the ceremony.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>Wedding ceremony (not exceeding 45 minutes in length) using standard religious or non-religious sermon at any location within the Eugene/Springfield vicinity <em>(additional charge for travel beyond Eugene/Springfield area)</em>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>Rehearsal (when scheduling permits) no more than two hours in length.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <span class="text-xs font-medium text-sage-700 bg-sage-50 px-3 py-1.5 rounded-lg border border-sage-200/70">
+                            <i class="fa-solid fa-file-signature mr-1"></i> Signing &amp; delivery of legal marriage certificate included
+                        </span>
+                        <a href="#contact" onclick="selectPackageInForm('Traditional Wedding Ceremony ($250)')" class="text-sm font-semibold text-rosewood-600 hover:text-rosewood-800 transition shrink-0">
+                            Inquire &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Package 4: Vow Renewal or Commitment Ceremony -->
+                <div class="bg-white rounded-3xl p-8 border border-rosewood-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 pb-4 mb-5 border-b border-rosewood-100">
+                            <div>
+                                <span class="inline-block text-xs font-semibold uppercase tracking-wider text-rosewood-600 mb-1">Celebrate Your Milestone</span>
+                                <h3 class="font-serif text-2xl font-bold text-stone-900">Vow Renewal or Commitment Ceremony</h3>
+                            </div>
+                            <span class="font-serif text-3xl font-bold text-rosewood-700">$150</span>
+                        </div>
+
+                        <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-500 mb-3">This package includes:</h4>
+                        <ul class="space-y-2.5 text-sm text-stone-700 mb-6">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>Consultation and on-going communication (via phone call, text, video call, or in person) to discuss preferences &amp; the ceremony.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>Ceremony (not exceeding 45 minutes in length) using standard religious or non-religious sermon at any location within the Eugene/Springfield vicinity <em>(additional charge for travel beyond Eugene/Springfield area)</em>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-plus text-rosewood-600 mt-1 shrink-0"></i>
+                                <span>Rehearsal option available <em>(See Ceremony Add-ons below)</em>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-info text-stone-400 mt-1 shrink-0"></i>
+                                <span class="text-stone-500">This option does not include the signing of a marriage license.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between gap-3">
+                        <span class="text-xs text-stone-500">Non-legal milestone or commitment ceremony</span>
+                        <a href="#contact" onclick="selectPackageInForm('Vow Renewal or Commitment Ceremony ($150)')" class="text-sm font-semibold text-rosewood-600 hover:text-rosewood-800 transition shrink-0">
+                            Inquire &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ceremony Add-ons & Last-Minute Availability Banner -->
+            <div class="bg-white rounded-3xl p-8 sm:p-10 border border-rosewood-200 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-6 border-b border-rosewood-100">
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-widest text-rosewood-600">Customize Your Day</span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-stone-900 mt-1">Ceremony Add-ons</h3>
+                    </div>
+                    <a href="#contact" class="self-start md:self-auto px-5 py-2.5 rounded-full bg-rosewood-600 hover:bg-rosewood-700 text-white text-sm font-medium transition shadow-sm">
+                        Ask About Add-ons
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <div class="p-5 rounded-2xl bg-rosewood-50/60 border border-rosewood-100 flex items-start justify-between gap-4">
+                        <div>
+                            <h4 class="font-serif font-bold text-lg text-stone-900">Custom Wedding Vows</h4>
+                            <p class="text-sm text-stone-600 mt-1">Personalized vow writing assistance crafted specifically around your love story.</p>
+                        </div>
+                        <span class="font-serif font-bold text-xl text-rosewood-700 shrink-0">$150</span>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-rosewood-50/60 border border-rosewood-100 flex items-start justify-between gap-4">
+                        <div>
+                            <h4 class="font-serif font-bold text-lg text-stone-900">Rehearsal Ceremony</h4>
+                            <p class="text-sm text-stone-600 mt-1">
+                                For Vow Renewal or Commitment Ceremony as an add-on <em>(complimentary for a regular Traditional Wedding Ceremony)</em>. One hour maximum. Officiant will be in plain clothes.
+                            </p>
+                        </div>
+                        <span class="font-serif font-bold text-xl text-rosewood-700 shrink-0">$75</span>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-rosewood-50/60 border border-rosewood-100 flex items-start justify-between gap-4">
+                        <div>
+                            <h4 class="font-serif font-bold text-lg text-stone-900">Witnesses Provided by Officiant</h4>
+                            <p class="text-sm text-stone-600 mt-1">Need legal witnesses for your marriage license? Up to a maximum of two witnesses can be provided.</p>
+                        </div>
+                        <span class="font-serif font-bold text-xl text-rosewood-700 shrink-0">$50 <span class="text-xs font-sans font-normal text-stone-500 block text-right">per witness</span></span>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-rosewood-50/60 border border-rosewood-100 flex items-start justify-between gap-4">
+                        <div>
+                            <h4 class="font-serif font-bold text-lg text-stone-900">Extended Travel Fee</h4>
+                            <p class="text-sm text-stone-600 mt-1">Additional travel fee applies to all ceremony or rehearsal locations outside of the Eugene/Springfield vicinity.</p>
+                        </div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-stone-600 bg-white px-3 py-1 rounded-full border border-stone-200 shrink-0">By Location</span>
+                    </div>
+                </div>
+
+                <!-- Emergency / Last-Minute Officiant Callout -->
+                <div class="rounded-2xl bg-stone-900 text-rosewood-100 p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div class="flex items-start gap-3.5">
+                        <div class="w-10 h-10 rounded-full bg-rosewood-600/30 text-rosewood-300 flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <p class="text-sm sm:text-base leading-relaxed">
+                            <strong class="text-white">Need an officiant on short notice?</strong> If your minister or officiant cancels unexpectedly, I may be able to officiate for you in a pinch. Reach out to me!
+                        </p>
+                    </div>
+                    <a href="tel:4583353848" class="shrink-0 px-5 py-2.5 rounded-full bg-rosewood-600 hover:bg-rosewood-500 text-white text-sm font-medium transition">
+                        Call/Text 458-335-3848
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Lisa Section -->
+    <section id="meet-lisa" class="py-16 sm:py-24 bg-white border-y border-rosewood-200/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Portrait / Photo Column -->
+                <div class="lg:col-span-5">
+                    <div class="relative max-w-md mx-auto">
+                        <div class="absolute -inset-3 rounded-3xl bg-rosewood-200/50 -rotate-2"></div>
+                        <div class="relative rounded-3xl overflow-hidden bg-white shadow-lg border border-rosewood-200">
+                            <img 
+                                src="https://placehold.co/600x720/faefef/7c3c3c?text=Lisa+Reynolds" 
+                                alt="Lisa Reynolds - Wedding Officiant" 
+                                class="w-full h-auto object-cover aspect-[5/6]"
+                                onerror="this.src='https://placehold.co/600x720/faefef/7c3c3c?text=Lisa+Reynolds'"
+                            >
+                            <div class="p-5 bg-white text-center border-t border-rosewood-100">
+                                <p class="font-serif text-xl font-bold text-stone-900">Lisa Reynolds</p>
+                                <p class="text-xs uppercase tracking-widest text-rosewood-600 mt-0.5">Ordained Wedding Officiant</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Biography Text Column -->
+                <div class="lg:col-span-7">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-rosewood-600">Meet Lisa</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-2 mb-6">
+                        Let's Get to Know Each Other
+                    </h2>
+
+                    <div class="space-y-5 text-stone-700 text-base sm:text-lg leading-relaxed">
+                        <p>
+                            Hello! Welcome to <strong>Mrs. Reynolds Enterprises, LLC</strong>. I am Lisa Reynolds, and during the day September through the first couple of weeks of June, I teach. After school, and on non-school days, I am an ordained wedding officiant.
+                        </p>
+                        <p>
+                            I have experience officiating weddings that are large, as well as more intimate ceremonies. I come away from each experience smiling and feeling the love. No matter what the size of the ceremony is; joy, love, and celebration are the primary themes of each event.
+                        </p>
+                        <p>
+                            I am married to a wonderful person who loves and supports me in all of my endeavors. I strongly believe in working hard and being the best I can be. I treat others the way I would want to be treated and approach people with a kind heart and loving spirit.
+                        </p>
+                        <p>
+                            People describe me as someone who is easy to work with. I am a good, compassionate communicator, and at the same time, am professional and easy going. It is important for me to have a role in making one of the most important days in your life special.
+                        </p>
+                    </div>
+
+                    <!-- Direct Connect Callout Box -->
+                    <div class="mt-8 p-6 rounded-2xl bg-rosewood-50/80 border border-rosewood-200 shadow-sm">
+                        <p class="font-serif text-lg font-semibold text-stone-900 mb-3">Let's connect!</p>
+                        <div class="flex flex-col sm:flex-row sm:items-center gap-4 text-sm sm:text-base">
+                            <a href="mailto:Lisa@mrsreynolds.com" class="inline-flex items-center gap-2 text-rosewood-700 hover:text-rosewood-800 font-medium">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Lisa@mrsreynolds.com</span>
+                            </a>
+                            <span class="hidden sm:inline text-stone-300">|</span>
+                            <a href="tel:4583353848" class="inline-flex items-center gap-2 text-rosewood-700 hover:text-rosewood-800 font-medium">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>458-335-3848 (call or text)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-semibold uppercase tracking-widest text-rosewood-600">Contact Us</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-900 mt-2 mb-4">
+                    Reach Out to Me Here
+                </h2>
+                <p class="text-stone-600">
+                    Have questions about your ceremony date, location, or custom vows? Send a message below or call/text directly.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Left Contact Details Card -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="p-8 rounded-3xl bg-stone-900 text-white shadow-md">
+                        <h3 class="font-serif text-2xl font-bold mb-2">Mrs. Reynolds Enterprises</h3>
+                        <p class="text-rosewood-200 text-sm mb-8">Officiating Love Stories</p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-rosewood-600/30 text-rosewood-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-stone-400">Phone (Call or Text)</p>
+                                    <a href="tel:4583353848" class="text-lg font-medium hover:text-rosewood-300 transition">
+                                        458-335-3848
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-rosewood-600/30 text-rosewood-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-stone-400">Email</p>
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <a href="mailto:Lisa@mrsreynolds.com" class="text-lg font-medium hover:text-rosewood-300 transition break-all">
+                                            Lisa@mrsreynolds.com
+                                        </a>
+                                        <button type="button" onclick="copyEmail()" title="Copy Email Address" class="text-xs px-2.5 py-1 rounded-lg bg-stone-800 hover:bg-stone-700 text-stone-300 transition">
+                                            Copy
+                                        </button>
+                                    </div>
+                                    <span id="copyFeedback" class="hidden text-xs text-sage-200 mt-1 block">Copied to clipboard!</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-rosewood-600/30 text-rosewood-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-regular fa-clock"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-stone-400">Hours & Availability</p>
+                                    <p class="text-base font-medium">By Appointment</p>
+                                    <p class="text-xs text-stone-400 mt-1">
+                                        Available after school hours (Sept–mid-June) and full availability on non-school days &amp; weekends.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Inquiry Form -->
+                <div class="lg:col-span-7">
+                    <form id="contactForm" class="p-8 sm:p-10 rounded-3xl bg-rosewood-50/60 border border-rosewood-200/80 shadow-sm space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-stone-700 mb-1.5">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your Name(s)" 
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-stone-300 text-stone-900 focus:outline-none focus:ring-2 focus:ring-rosewood-500 focus:border-transparent transition">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-stone-700 mb-1.5">Email <span class="text-rosewood-600">*</span></label>
+                                <input type="email" id="email" name="email" required placeholder="you@example.com" 
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-stone-300 text-stone-900 focus:outline-none focus:ring-2 focus:ring-rosewood-500 focus:border-transparent transition">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="weddingDate" class="block text-sm font-medium text-stone-700 mb-1.5">Estimated Wedding Date</label>
+                                <input type="date" id="weddingDate" name="weddingDate" 
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-stone-300 text-stone-900 focus:outline-none focus:ring-2 focus:ring-rosewood-500 focus:border-transparent transition">
+                            </div>
+                            <div>
+                                <label for="packageSelect" class="block text-sm font-medium text-stone-700 mb-1.5">Interested Package</label>
+                                <select id="packageSelect" name="packageSelect"
+                                    class="w-full px-4 py-3 rounded-xl bg-white border border-stone-300 text-stone-900 focus:outline-none focus:ring-2 focus:ring-rosewood-500 focus:border-transparent transition">
+                                    <option value="">Select a package (optional)</option>
+                                    <option value="The Short and Sweet ($50)">The Short and Sweet ($50)</option>
+                                    <option value="The Short and Sweet Plus ($75)">The Short and Sweet Plus ($75)</option>
+                                    <option value="Traditional Wedding Ceremony ($250)">Traditional Wedding Ceremony ($250)</option>
+                                    <option value="Vow Renewal or Commitment Ceremony ($150)">Vow Renewal or Commitment Ceremony ($150)</option>
+                                    <option value="Last-Minute / Emergency Officiating">Last-Minute / Emergency Officiating</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="venue" class="block text-sm font-medium text-stone-700 mb-1.5">Ceremony Location / City</label>
+                            <input type="text" id="venue" name="venue" placeholder="e.g., Eugene, OR or Springfield, OR" 
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-stone-300 text-stone-900 focus:outline-none focus:ring-2 focus:ring-rosewood-500 focus:border-transparent transition">
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-stone-700 mb-1.5">Tell me about your wedding</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Share details about your ceremony style, guest count, or any questions you have..." 
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-stone-300 text-stone-900 focus:outline-none focus:ring-2 focus:ring-rosewood-500 focus:border-transparent transition"></textarea>
+                        </div>
+
+                        <!-- Form Status Banner -->
+                        <div id="formStatus" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+
+                        <div class="flex flex-col sm:flex-row items-center gap-3 pt-2">
+                            <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-rosewood-600 hover:bg-rosewood-700 text-white font-medium shadow-sm transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Send</span>
+                            </button>
+                            <button type="reset" onclick="resetFormStatus()" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white hover:bg-stone-100 text-stone-600 border border-stone-300 font-medium transition">
+                                Cancel
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-300 py-12 border-t border-stone-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left">
+                    <p class="font-serif text-xl font-bold text-white">Mrs. Reynolds Enterprises, LLC</p>
+                    <p class="text-sm text-stone-400 mt-1">Reynolds Enterprises: Officiating Love Stories</p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-6 text-sm">
+                    <a href="tel:4583353848" class="hover:text-white transition flex items-center gap-2">
+                        <i class="fa-solid fa-phone text-rosewood-400"></i>
+                        <span>458-335-3848</span>
+                    </a>
+                    <a href="mailto:Lisa@mrsreynolds.com" class="hover:text-white transition flex items-center gap-2">
+                        <i class="fa-solid fa-envelope text-rosewood-400"></i>
+                        <span>Lisa@mrsreynolds.com</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-stone-800 mt-8 pt-8 text-center text-xs text-stone-500">
+                <p>Copyright &copy; <span id="currentYear">2026</span> Mrs. Reynolds Enterprises, LLC - All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Helper to copy Email to Clipboard
+        function copyEmail() {
+            const tempInput = document.createElement('input');
+            tempInput.value = 'Lisa@mrsreynolds.com';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const feedback = document.getElementById('copyFeedback');
+            if (feedback) {
+                feedback.classList.remove('hidden');
+                setTimeout(() => {
+                    feedback.classList.add('hidden');
+                }, 2500);
+            }
+        }
+
+        // Pre-select package in contact form when clicking "Inquire" on a rate card
+        function selectPackageInForm(packageName) {
+            const packageSelect = document.getElementById('packageSelect');
+            if (packageSelect) {
+                packageSelect.value = packageName;
+            }
+        }
+
+        // Reset form status banner on form reset
+        function resetFormStatus() {
+            const formStatus = document.getElementById('formStatus');
+            if (formStatus) {
+                formStatus.classList.add('hidden');
+            }
+        }
+
+        // Initialize DOM event listeners safely once the document is ready
+        function initSite() {
+            // Set current copyright year automatically
+            const yearEl = document.getElementById('currentYear');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // Static-site compatible Contact Form handler (uses mailto fallback for GitHub Pages)
+            const contactForm = document.getElementById('contactForm');
+            const formStatus = document.getElementById('formStatus');
+
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+
+                    const nameEl = document.getElementById('name');
+                    const emailEl = document.getElementById('email');
+                    const weddingDateEl = document.getElementById('weddingDate');
+                    const packageSelectEl = document.getElementById('packageSelect');
+                    const venueEl = document.getElementById('venue');
+                    const messageEl = document.getElementById('message');
+
+                    const name = nameEl ? nameEl.value.trim() : '';
+                    const email = emailEl ? emailEl.value.trim() : '';
+                    const weddingDate = weddingDateEl ? weddingDateEl.value : '';
+                    const selectedPackage = packageSelectEl ? packageSelectEl.value : '';
+                    const venue = venueEl ? venueEl.value.trim() : '';
+                    const message = messageEl ? messageEl.value.trim() : '';
+
+                    const subject = encodeURIComponent(`Wedding Officiant Inquiry from ${name || 'Couple'}`);
+                    const bodyLines = [
+                        `Name: ${name}`,
+                        `Email: ${email}`,
+                        weddingDate ? `Estimated Wedding Date: ${weddingDate}` : '',
+                        selectedPackage ? `Interested Package: ${selectedPackage}` : '',
+                        venue ? `Location / Venue: ${venue}` : '',
+                        '',
+                        'Message:',
+                        message
+                    ].filter(Boolean).join('\n');
+
+                    const mailtoUrl = `mailto:Lisa@mrsreynolds.com?subject=${subject}&body=${encodeURIComponent(bodyLines)}`;
+
+                    if (formStatus) {
+                        formStatus.className = 'p-4 rounded-xl text-sm font-medium bg-sage-100 text-sage-800 border border-sage-200 block';
+                        formStatus.innerHTML = `Opening your email app to send your inquiry to <strong>Lisa@mrsreynolds.com</strong>... If it doesn't open automatically, <a href="${mailtoUrl}" class="underline font-semibold">click here</a>.`;
+                    }
+
+                    window.location.href = mailtoUrl;
+                });
+            }
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initSite);
+        } else {
+            initSite();
+        }
+    </script>
+</body>
+</html>
